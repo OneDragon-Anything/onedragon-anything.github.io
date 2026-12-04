@@ -118,7 +118,6 @@ D:\ZZZ-OD
       - 从 [CNB Releases](https://cnb.cool/OneDragon-Anything/ZenlessZoneZero-OneDragon/-/releases) 下载
       - 从 [Mirror酱](https://mirrorchyan.com/zh/projects?rid=ZZZ-OneDragon&arch=x64&channel=stable)（需要 Mirror CDK，<font color="red">选择 x64</font>，对应 `WithRuntime-Full` 包）
    - 也可以下载 `ZenlessZoneZero-OneDragon-<版本>-WithRuntime.zip`，但其不包含识别模型，首次使用需要下载的内容更多。
-   - 首次安装不能使用不带版本号的 `RuntimeLauncher.zip`，该压缩包只用于更新已有环境
 2. 解压
    - 按照上方的[安装路径要求](#安装路径要求)，将压缩包完整解压到最终目录
    - 不要单独移动 `OneDragon-RuntimeLauncher.exe`，也不要删除同一目录下的 `.runtime` 或 `src` 文件夹
@@ -126,9 +125,6 @@ D:\ZZZ-OD
    - 运行 `OneDragon-RuntimeLauncher.exe`
    - 第一次打开会自动补齐并更新程序文件，需要保持网络连接
    - 后续启动会根据 `自动更新` 设置检查程序更新
-4. 后续更新
-   - `ZenlessZoneZero-OneDragon-RuntimeLauncher.zip` 只用于更新已有的集成启动器环境
-   - 首次安装不能使用该更新包，必须下载带版本号的 `WithRuntime-Full.zip` 或 `WithRuntime.zip`
 
 ### 源码启动器（需要安装器走一次安装流程）
 
@@ -178,6 +174,7 @@ D:\ZZZ-OD
 6. 启动
    - 安装完成后点击 `启动程序`
    - 之后也可以直接运行 `OneDragon-Launcher.exe`
+   - 后续启动会根据 `自动更新` 设置检查程序更新
    - 安装器不参与日常运行，安装完成后可以删除；需要重新安装或修复环境时再下载
    - `.install` 文件夹内残留的安装压缩包，在安装成功后可以删除；不要删除整个 `.install` 文件夹
 
@@ -257,6 +254,7 @@ D:\ZZZ-OD
 2. 启动器
    - 在 `资源管理` 的 `启动器` 卡片中，卡片会自动对应你当前正在使用的启动器（源码启动器或集成启动器），在卡片的下拉框中选择稳定版或测试版进行更新
    - 手动更新时，源码启动器使用 `Launcher.zip`，集成启动器使用 `RuntimeLauncher.zip`
+   - 这类不带版本号的压缩包只用于更新已有环境，首次安装请下载带版本号的完整包
 3. 识别模型
    - **一条龙依赖图像识别，及时更新识别模型非常重要**
    - 在 `资源管理` 中更新 OCR、闪光识别、空洞格子识别和迷失之地识别模型

@@ -110,6 +110,10 @@ export const zhSidebar = sidebar({
               link: "feat/feat_one_dragon/withered_domain"
             },
             {
+              text: "零号业绩速刷",
+              link: "feat/feat_one_dragon/hollow_eval_speed"
+            },
+            {
               text: "式舆防卫战",
               link: "feat/feat_one_dragon/shiyu_defense"
             },
@@ -140,6 +144,11 @@ export const zhSidebar = sidebar({
       ],
     },
     {
+      text: "插件",
+      icon: "puzzle-piece",
+      link: "plugin/plugin"
+    },
+    {
       text: "资源管理",
       icon: "arrows-rotate",
       link: "resource_management"
@@ -151,10 +160,6 @@ export const zhSidebar = sidebar({
         {
           text: "设置-游戏设置",
           link: "setting/setting_game"
-        },
-        {
-          text: "设置-Overlay",
-          link: "setting/setting_overlay"
         },
         {
           text: "设置-脚本环境",

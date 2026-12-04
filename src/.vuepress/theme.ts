@@ -41,6 +41,9 @@ export default hopeTheme({
 
     icon: {
       assets: "fontawesome-with-brands",
+      // 修复图标空白：原先走 jsdelivr CDN，国内不可达
+      // 只能用 "all"，设 true 会深导入 CJS 图标文件，dev 下直接白屏
+      offline: "all",
     },
 
     // Note: This is for testing ONLY!

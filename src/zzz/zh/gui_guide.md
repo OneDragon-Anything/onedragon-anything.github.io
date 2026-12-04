@@ -19,15 +19,18 @@ date: 2026-07-02
 | [画中画](./feat/pip.md) | 游戏切到后台时显示置顶预览窗口，点击窗口可快速切回游戏 |
 | 点赞 | 前往 GitHub Star、访问 GitHub 指南、赞赏及查看贡献者信息 |
 | 开发工具 | 提供图像分析、模板管理、画面管理、代理人模板生成、截图助手、指令调试等开发和排障工具 |
-| [资源管理](#资源管理) | 管理代码同步、启动器、OCR 识别和各类专用识别模型，并统一配置下载源与网络代理 |
+| [插件](./plugin/plugin.md) | 管理本机已安装的插件，并从插件商店订阅第三方插件 |
+| [资源管理](./resource_management.md) | 管理代码同步、启动器、OCR 识别和各类专用识别模型，并统一配置下载源与网络代理 |
 | 账户管理 | 管理多账号实例、游戏路径、区服和账号信息 |
-| [设置](#设置) | 配置游戏设置、Overlay、脚本环境、通知设置和自定义设置 |
+| [设置](#设置) | 配置游戏设置（含 Overlay 调试面板）、脚本环境、通知设置和自定义设置 |
 
 ## 一条龙
 
 | 子页面 | 用途 |
 | --- | --- |
 | [一条龙运行](./feat/feat_one_dragon/onedragon.md#一条龙运行) | 勾选要跑的日常功能，点击开始一键全清 |
+| [应用通知](./feat/feat_one_dragon/onedragon.md#应用通知) | 配置每个应用发不发通知、任务中途要不要逐条发 |
+| [结束后](./feat/feat_one_dragon/onedragon.md#结束后) | 设置跑完一条龙后关闭游戏、关机还是休眠 |
 | [体力计划](./feat/feat_one_dragon/charge_plan.md) | 配置体力刷本的计划 |
 | [预备编队](./feat/feat_one_dragon/onedragon.md#预备编队) | 配置和识别游戏内的预备编队 |
 | [灵敏度校准](./feat/feat_one_dragon/onedragon.md#灵敏度校准) | 校准鼠标/手柄的转向灵敏度 |
@@ -36,8 +39,7 @@ date: 2026-07-02
 
 | 子页面 | 用途 |
 | --- | --- |
-| [游戏设置](./setting/setting_game.md) | 配置输入方式、后台模式、启动参数、HDR 切换和按键设置等 |
-| [Overlay](./setting/setting_overlay.md) | 配置运行时叠加层、识别绘制、状态面板、性能指标和 patched 截图 |
+| [游戏设置](./setting/setting_game.md) | 配置输入方式、后台模式、启动参数、HDR 切换、Overlay 调试面板和按键设置等 |
 | [脚本环境](./setting/setting_env.md) | 配置截图方法、调试模式、开发者模式、Pip 源、网络代理和脚本按键等 |
 | [通知设置](./setting/setting_notify.md) | 配置运行结果推送、推送渠道、代理和测试通知 |
 | [自定义设置](./setting/setting_custom.md) | 配置界面语言、主题、主题色和主页背景等外观选项 |

@@ -1,81 +1,48 @@
 # 一条龙主页
 
-本项目为一条龙的官方网站提供支持，基于 [VuePress](https://vuepress.vuejs.org/zh/) 框架。
+一条龙的官方网站，基于 [VuePress](https://vuepress.vuejs.org/zh/) 构建，文档内容为 `src/` 下的 Markdown。
 
 ## 🚀 快速开始
 
-### 如果需要修改文档内容，可直接定位到对应的 Markdown 文件，修改后保存即可。
-
-### 1️⃣ 前置准备
-
-确保你的机器上安装了 [Node.js v20.17.0](https://nodejs.org/dist/v20.17.0/node-v20.17.0-win-x64.zip)，然后运行以下命令安装并激活 pnpm：
+### 1️⃣ 环境准备
 
 ```powershell
-winget install OpenJS.NodeJS.LTS; corepack enable; corepack prepare pnpm@latest --activate
+winget install OpenJS.NodeJS.LTS   # 安装 Node.js
+npm install -g pnpm                # 安装 pnpm 包管理器
 ```
 
-> 执行完后**必须关闭并重新打开 PowerShell 窗口**
+> 装完重开终端，当前窗口还认不到新装的 `node` / `pnpm`。
 
 ### 2️⃣ 安装依赖
 
 ```powershell
-# 设置淘宝源（可选，加快下载速度）
-npm config set registry https://registry.npmmirror.com
-
-# 安装依赖
-pnpm install
+npm config set registry https://registry.npmmirror.com   # 可选：把源换到国内镜像
+pnpm install                                             # 安装项目依赖
 ```
 
-### 3️⃣ 本地运行
+### 3️⃣ 本地开发
 
 ```powershell
-pnpm docs:dev
+pnpm docs:dev   # 本地预览官网页面
 ```
 
-你会在控制台看到如下内容：
+浏览器打开 [localhost:8080](http://localhost:8080)，改完保存页面自动刷新。
 
-```
-✔ Initializing and preparing data - done in 1.09s
-
-  vite v6.3.5 dev server running at:
-
-  ➜  Local:   http://localhost:8080/
-  ➜  Network: http://172.23.224.1:8080/
-  ➜  Network: http://192.168.2.6:8080/
-```
-
-你可以 Ctrl+鼠标左键点击上述地址来预览文档，也可以直接访问 `http://localhost:8080/`
-
-### 4️⃣ 生成静态文件
+### 4️⃣ 构建预览
 
 ```powershell
-pnpm docs:build
+pnpm docs:build     # 构建静态站点
+pnpm docs:preview   # 预览构建后的成品
 ```
 
-静态文件将生成到 `src/.vuepress/dist/` 目录。
+预览地址 [localhost:4173](http://localhost:4173)，没有热更新，改完得重新 build 才看得到。
 
-### 5️⃣ 预览构建结果
+### 🟦 其他命令
 
 ```powershell
-pnpm docs:preview
+pnpm docs:update-package   # 升级 VuePress 与主题
+pnpm docs:clean-dev        # 清缓存后重启开发预览
 ```
-
-### 其他命令
-
-```powershell
-# 更新版本
-pnpm docs:update-package
-```
-
-## 🤝 贡献指南
-
-欢迎贡献你的改进！
-
-1. Fork 本仓库
-2. 创建分支：`git checkout -b feature/your-feature`
-3. 提交修改：`git commit -m "feat: 添加新功能"`
-4. 推送分支：`git push origin feature/your-feature`
-5. 创建 Pull Request
 
 ## 🎨 资源链接
 
