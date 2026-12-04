@@ -8,6 +8,18 @@ importers:
 
   .:
     devDependencies:
+      '@fortawesome/fontawesome-svg-core':
+        specifier: ^7.0.0
+        version: 7.3.1
+      '@fortawesome/free-brands-svg-icons':
+        specifier: ^7.0.0
+        version: 7.3.1
+      '@fortawesome/free-regular-svg-icons':
+        specifier: ^7.0.0
+        version: 7.3.1
+      '@fortawesome/free-solid-svg-icons':
+        specifier: ^7.0.0
+        version: 7.3.1
       '@vuepress/bundler-vite':
         specifier: 2.0.0-rc.31
         version: 2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0)
@@ -40,7 +52,7 @@ importers:
         version: 2.0.0-rc.31(@vue/compiler-sfc@3.5.44)(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(rolldown@1.2.16)(rollup@4.59.0)(vite@8.3.5(@types/node@26.6.6)(sass-embedded@1.107.0)(sass@1.107.0))(vue@3.5.44)
       vuepress-theme-hope:
         specifier: 2.0.0-rc.110
-        version: 2.0.0-rc.110(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(@vuepress/plugin-docsearch@2.0.0-rc.137(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(vuepress@2.0.0-rc.31(@vue/compiler-sfc@3.5.44)(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(rolldown@1.2.16)(rollup@4.59.0)(vite@8.3.5(@types/node@26.6.6)(sass-embedded@1.107.0)(sass@1.107.0))(vue@3.5.44)))(markdown-it@14.3.3)(sass-embedded@1.107.0)(sass@1.107.0)(vuepress@2.0.0-rc.31(@vue/compiler-sfc@3.5.44)(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(rolldown@1.2.16)(rollup@4.59.0)(vite@8.3.5(@types/node@26.6.6)(sass-embedded@1.107.0)(sass@1.107.0))(vue@3.5.44))
+        version: 2.0.0-rc.110(a5796945e0321362a1462a8fd03e6461)
 
 packages:
 
@@ -89,6 +101,26 @@ packages:
 
   '@docsearch/js@5.2.0':
     resolution: {integrity: sha512-5gIXOpG72MIptdCL40xPRDElWKzIM/gZpCLXN115cOOCWFbUUv+AkXhPPVZv5uRuIqIXygrT2ZpUgSxsD2xifA==}
+
+  '@fortawesome/fontawesome-common-types@7.3.1':
+    resolution: {integrity: sha512-k0C0sdHmZtAo6dRDtd1Z/qcpyHbL0CKsjV8seMY/21xGhY5Wsv0XRmiI/xEEH4y2c9b1+jvgNs/3EqhV27yUEA==}
+    engines: {node: '>=6'}
+
+  '@fortawesome/fontawesome-svg-core@7.3.1':
+    resolution: {integrity: sha512-BoxVN3PKnMbgStHhjoaky/oWdxHomDqmBVA24IA3KEmssFGeI7u9YT/BJceOjIum/t6TpPa/vcMKaVYQeIQ/3Q==}
+    engines: {node: '>=6'}
+
+  '@fortawesome/free-brands-svg-icons@7.3.1':
+    resolution: {integrity: sha512-8eiNzycuFhy3mZsi5EVO8JpO3H8l7/kSCl4Gk4iUew9hJuzYFqAAD6kqgeEup3+YZ9hL+5cjjorGzrRLkYuURg==}
+    engines: {node: '>=6'}
+
+  '@fortawesome/free-regular-svg-icons@7.3.1':
+    resolution: {integrity: sha512-q1EsmL7Q8DDnkRBUjSvrxbq7c9oVwwVjCn/xa5apKmdp65YSgzUg2y0Ltnd5aDbT6GdAQQdXql5Ha90ArqIReQ==}
+    engines: {node: '>=6'}
+
+  '@fortawesome/free-solid-svg-icons@7.3.1':
+    resolution: {integrity: sha512-v0BLa0eqg7ubvVWeNSHVBs8fWH/GJicERZoJaxJ3FE/lj67VSqzoMg9pzfZVOfLMX10y0pGwQAuxoRVVH2patg==}
+    engines: {node: '>=6'}
 
   '@iconify/types@2.0.0':
     resolution: {integrity: sha512-+wluvCrRhXrhyOmRDJ3q8mux9JkKy5SJ/v8ol2tu4FVjyYvtEzkc/3pK15ET6RKg4b4w4BmTk1+gsCUhf21Ykg==}
@@ -2565,6 +2597,24 @@ snapshots:
 
   '@docsearch/js@5.2.0': {}
 
+  '@fortawesome/fontawesome-common-types@7.3.1': {}
+
+  '@fortawesome/fontawesome-svg-core@7.3.1':
+    dependencies:
+      '@fortawesome/fontawesome-common-types': 7.3.1
+
+  '@fortawesome/free-brands-svg-icons@7.3.1':
+    dependencies:
+      '@fortawesome/fontawesome-common-types': 7.3.1
+
+  '@fortawesome/free-regular-svg-icons@7.3.1':
+    dependencies:
+      '@fortawesome/fontawesome-common-types': 7.3.1
+
+  '@fortawesome/free-solid-svg-icons@7.3.1':
+    dependencies:
+      '@fortawesome/fontawesome-common-types': 7.3.1
+
   '@iconify/types@2.0.0': {}
 
   '@iconify/utils@3.1.7':
@@ -3490,7 +3540,7 @@ snapshots:
     dependencies:
       vuepress: 2.0.0-rc.31(@vue/compiler-sfc@3.5.44)(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(rolldown@1.2.16)(rollup@4.59.0)(vite@8.3.5(@types/node@26.6.6)(sass-embedded@1.107.0)(sass@1.107.0))(vue@3.5.44)
 
-  '@vuepress/plugin-icon@2.0.0-rc.137(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(markdown-it@14.3.3)(vuepress@2.0.0-rc.31(@vue/compiler-sfc@3.5.44)(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(rolldown@1.2.16)(rollup@4.59.0)(vite@8.3.5(@types/node@26.6.6)(sass-embedded@1.107.0)(sass@1.107.0))(vue@3.5.44))':
+  '@vuepress/plugin-icon@2.0.0-rc.137(@fortawesome/fontawesome-svg-core@7.3.1)(@fortawesome/free-brands-svg-icons@7.3.1)(@fortawesome/free-regular-svg-icons@7.3.1)(@fortawesome/free-solid-svg-icons@7.3.1)(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(markdown-it@14.3.3)(vuepress@2.0.0-rc.31(@vue/compiler-sfc@3.5.44)(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(rolldown@1.2.16)(rollup@4.59.0)(vite@8.3.5(@types/node@26.6.6)(sass-embedded@1.107.0)(sass@1.107.0))(vue@3.5.44))':
     dependencies:
       '@iconify/types': 2.0.0
       '@iconify/utils': 3.1.7
@@ -3499,6 +3549,11 @@ snapshots:
       '@vueuse/core': 15.0.0(vue@3.5.44)
       vue: 3.5.44
       vuepress: 2.0.0-rc.31(@vue/compiler-sfc@3.5.44)(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(rolldown@1.2.16)(rollup@4.59.0)(vite@8.3.5(@types/node@26.6.6)(sass-embedded@1.107.0)(sass@1.107.0))(vue@3.5.44)
+    optionalDependencies:
+      '@fortawesome/fontawesome-svg-core': 7.3.1
+      '@fortawesome/free-brands-svg-icons': 7.3.1
+      '@fortawesome/free-regular-svg-icons': 7.3.1
+      '@fortawesome/free-solid-svg-icons': 7.3.1
     transitivePeerDependencies:
       - '@vuepress/bundler-vite'
       - '@vuepress/bundler-webpack'
@@ -4978,7 +5033,7 @@ snapshots:
       - '@vuepress/bundler-webpack'
       - typescript
 
-  vuepress-theme-hope@2.0.0-rc.110(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(@vuepress/plugin-docsearch@2.0.0-rc.137(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(vuepress@2.0.0-rc.31(@vue/compiler-sfc@3.5.44)(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(rolldown@1.2.16)(rollup@4.59.0)(vite@8.3.5(@types/node@26.6.6)(sass-embedded@1.107.0)(sass@1.107.0))(vue@3.5.44)))(markdown-it@14.3.3)(sass-embedded@1.107.0)(sass@1.107.0)(vuepress@2.0.0-rc.31(@vue/compiler-sfc@3.5.44)(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(rolldown@1.2.16)(rollup@4.59.0)(vite@8.3.5(@types/node@26.6.6)(sass-embedded@1.107.0)(sass@1.107.0))(vue@3.5.44)):
+  vuepress-theme-hope@2.0.0-rc.110(a5796945e0321362a1462a8fd03e6461):
     dependencies:
       '@vuepress/helper': 2.0.0-rc.135(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(vuepress@2.0.0-rc.31(@vue/compiler-sfc@3.5.44)(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(rolldown@1.2.16)(rollup@4.59.0)(vite@8.3.5(@types/node@26.6.6)(sass-embedded@1.107.0)(sass@1.107.0))(vue@3.5.44))
       '@vuepress/plugin-active-header-links': 2.0.0-rc.135(vuepress@2.0.0-rc.31(@vue/compiler-sfc@3.5.44)(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(rolldown@1.2.16)(rollup@4.59.0)(vite@8.3.5(@types/node@26.6.6)(sass-embedded@1.107.0)(sass@1.107.0))(vue@3.5.44))
@@ -4989,7 +5044,7 @@ snapshots:
       '@vuepress/plugin-copy-code': 2.0.0-rc.137(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(vuepress@2.0.0-rc.31(@vue/compiler-sfc@3.5.44)(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(rolldown@1.2.16)(rollup@4.59.0)(vite@8.3.5(@types/node@26.6.6)(sass-embedded@1.107.0)(sass@1.107.0))(vue@3.5.44))
       '@vuepress/plugin-copyright': 2.0.0-rc.137(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(vuepress@2.0.0-rc.31(@vue/compiler-sfc@3.5.44)(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(rolldown@1.2.16)(rollup@4.59.0)(vite@8.3.5(@types/node@26.6.6)(sass-embedded@1.107.0)(sass@1.107.0))(vue@3.5.44))
       '@vuepress/plugin-git': 2.0.0-rc.137(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(vuepress@2.0.0-rc.31(@vue/compiler-sfc@3.5.44)(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(rolldown@1.2.16)(rollup@4.59.0)(vite@8.3.5(@types/node@26.6.6)(sass-embedded@1.107.0)(sass@1.107.0))(vue@3.5.44))
-      '@vuepress/plugin-icon': 2.0.0-rc.137(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(markdown-it@14.3.3)(vuepress@2.0.0-rc.31(@vue/compiler-sfc@3.5.44)(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(rolldown@1.2.16)(rollup@4.59.0)(vite@8.3.5(@types/node@26.6.6)(sass-embedded@1.107.0)(sass@1.107.0))(vue@3.5.44))
+      '@vuepress/plugin-icon': 2.0.0-rc.137(@fortawesome/fontawesome-svg-core@7.3.1)(@fortawesome/free-brands-svg-icons@7.3.1)(@fortawesome/free-regular-svg-icons@7.3.1)(@fortawesome/free-solid-svg-icons@7.3.1)(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(markdown-it@14.3.3)(vuepress@2.0.0-rc.31(@vue/compiler-sfc@3.5.44)(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(rolldown@1.2.16)(rollup@4.59.0)(vite@8.3.5(@types/node@26.6.6)(sass-embedded@1.107.0)(sass@1.107.0))(vue@3.5.44))
       '@vuepress/plugin-links-check': 2.0.0-rc.135(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(vuepress@2.0.0-rc.31(@vue/compiler-sfc@3.5.44)(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(rolldown@1.2.16)(rollup@4.59.0)(vite@8.3.5(@types/node@26.6.6)(sass-embedded@1.107.0)(sass@1.107.0))(vue@3.5.44))
       '@vuepress/plugin-markdown-chart': 2.0.0-rc.137(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(markdown-it@14.3.3)(vuepress@2.0.0-rc.31(@vue/compiler-sfc@3.5.44)(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(rolldown@1.2.16)(rollup@4.59.0)(vite@8.3.5(@types/node@26.6.6)(sass-embedded@1.107.0)(sass@1.107.0))(vue@3.5.44))
       '@vuepress/plugin-markdown-ext': 2.0.0-rc.137(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(markdown-it@14.3.3)(vuepress@2.0.0-rc.31(@vue/compiler-sfc@3.5.44)(@vuepress/bundler-vite@2.0.0-rc.31(@types/node@26.6.6)(@vue/compiler-sfc@3.5.44)(rollup@4.59.0)(sass-embedded@1.107.0)(sass@1.107.0))(rolldown@1.2.16)(rollup@4.59.0)(vite@8.3.5(@types/node@26.6.6)(sass-embedded@1.107.0)(sass@1.107.0))(vue@3.5.44))
